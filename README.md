@@ -2,16 +2,11 @@
 
 Code for the article *"RustNet: Attention-Guided, Pretrained Full-Resolution Segmentation of Wheat Stripe Rust in Field Images"*.
 
-## Which file does what
+## Main notebook
 
-| Notebook | Stage | What it shows | Used in the article? |
-|---|---|---|---|
-| `NWRD_Wheat_Rust_v2.ipynb` | 1 | U-Net with adaptive patching with feedback (APF, 128 px patches): training, variant comparison, ensemble and test-time augmentation | No (earlier development) |
-| `RustNet_Wheat_Rust_v3.ipynb` | 2 | Introduces RustNet (pretrained ResNet-34, scSE attention, full-resolution branch, deep supervision) and compares five model variants | No (superseded by v5) |
-| `RustNet_Wheat_Rust_v4_extended_metrics.ipynb` | 3 | v3 plus extended metrics (specificity, MCC, kappa, ROC-AUC, PR-AUC, confusion matrix) | No (superseded by v5) |
-| `RustNet_Wheat_Rust_v5_benchmarks.ipynb` | 4 | **Main notebook:** v4 plus DeepLabV3 and SegFormer benchmarks (benchmark results are not reported in the article) | **Yes** |
+`RustNet_Wheat_Rust_v5_benchmarks.ipynb` contains the training and evaluation used in the article: the five-variant model comparison, the three-model ensemble, test-time augmentation and the extended metrics. It also has a DeepLabV3 and SegFormer benchmark cell, whose results are not reported in the article.
 
-**To reproduce the article, use v5 only.** The other notebooks record how the method was developed.
+## Scripts
 
 | Script | Purpose |
 |---|---|
